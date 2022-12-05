@@ -1,0 +1,27 @@
+# Electromechanical Lock
+
+## Need Statement
+An electric automobile industry and furniture company are conducting a contest to get best looking mechanism for vehicles, doors, tables, drawers etc.
+
+## Introduction
+* Electromechanical locks has a wide range of usage where there are demands of fast locking and operation. Electromechanical locks can be used on both light and heavy interior doors, exterior doors and also on fire protective doors.
+* These electronic door locks can be controlled by a variety of electrical impulse generating equipment. For example access control systems, keypad, card reader and timer. 
+* The locks have sensors with the following monitoring outputs: position of bolt, handle down, request to exit, door status.
+* The locks can always be opened mechanically through cylinder or thumbturn.
+
+## Importance of Electromechanical locks
+* Probably the first advantage of an electromechanical lock is the choice of electronic credentials. These include a keypad and codes, electronic cards including magstripe, proximity and smart cards, and biometrics including fingerprint, facial characteristics and retina scans.
+* An advantage of electromechanical locks is employees, especially maintenance and security personnel, no longer have to carry rings of keys for access.
+* Mechanical override is an important consideration. If the electronics stop functioning, a mechanical override can be a lifesaver. On the other hand, mechanical override is not monitored on some electromechanical locks, permitting someone to use a key in order to gain access at anytime without a record.
+* Requiring more than one credential can provide a higher level of security.
+* Some electromechanical locks keep a record of which users have gained access and which have been refused access.
+* Add time and date to an electromechanical lock and you can limit access for one, many or all to specific dates and times. You can know when each unique user gains access (and if desired egress), at what day and time.
+*  Some electromechanical locks provide dual purposes to control access and to be a time clock to know exactly when persons arrive. Some electromechanical locks and operating software enable companies to determine the time and attendance of personnel.
+* Electromechanical locks can be master keyed (programmed) to operate all of the locks each user requires in order to do their jobs. If the locks are networked, the programming is at a central computer. If not networked, each lock must be programmed for each user.
+* Electromechanical locks can provide remote access as well as one-time user codes for a single use by an authorized individual. A one-time user code is designed for single access and can be programmed to expire if the code has not been entered with a specified period of time.
+
+## Disadvantages of an Electromechanical lock
+* The disadvantage is that mechanical locks are usually easier to make repairs and less expensive to replace.
+* Many electromechanical locks are designed for field troubleshooting, but are not designed for field repair. They may require replacement instead of repair.
+* It requires low break-in force, and requires continuous power supply in order to maintain the locked state, higher power consumption and limited life of the back-up battery.
+
