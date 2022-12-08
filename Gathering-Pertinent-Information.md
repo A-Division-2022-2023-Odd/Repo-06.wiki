@@ -48,6 +48,13 @@ An electric automobile industry and furniture company are conducting a contest t
 
 ![](https://commercial.schlage.com/content/dam/schlage-commercial/product-images/cylindrical-locks/SCH_ND10_RHO_626_1000x1000_EXT-ASM.png)
 
+4. Biometric EM lock
+> Fingerprint Reader, Built-in card reader
+User verification with Fingerprint or card
+Numeric Keys, Tamper Alarm
+Reading Head to data Output. Few of Biometric EM locks other than fingerprint can also have an IRIS scanner, Face lock etc.
+
+![](https://5.imimg.com/data5/UO/UC/MY-46674413/biometric-electronic-lock-for-wooden-door-500x500.jpg)
 
 # Links 
 1. https://www.safetron.com/en/products/electromechanical-locks
