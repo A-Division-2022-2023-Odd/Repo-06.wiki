@@ -56,6 +56,9 @@ Reading Head to data Output. Few of Biometric EM locks other than fingerprint ca
 
 ![](https://5.imimg.com/data5/UO/UC/MY-46674413/biometric-electronic-lock-for-wooden-door-500x500.jpg)
 
+## Components to use in our project
+
+
 # Links 
 1. https://www.safetron.com/en/products/electromechanical-locks
 1. https://www.locksmithledger.com/electronics-access-control/article/10252619/benefits-of-electromechanical-locks-for-controlling-access
