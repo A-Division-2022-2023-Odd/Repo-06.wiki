@@ -57,6 +57,25 @@ Reading Head to data Output. Few of Biometric EM locks other than fingerprint ca
 ![](https://5.imimg.com/data5/UO/UC/MY-46674413/biometric-electronic-lock-for-wooden-door-500x500.jpg)
 
 ## Components to use in our project
+1. Arduino mother board
+1. Fingerprint Scanner (Electrical Part)
+1. Wires and cables
+1. Combination lock (Mechanical Part)
+1. MDF Board
+1. Pneumatic actuator Servo Motor
+1. Solenoid lock
+1. Transistor
+1. 4x4 Matrix membrane type keypad
+
+## Idea or Execution of the plan
+
+Here are the link to the videos that we are going to be referring to while making the Electromechanical lock 
+
+> [Fingerprint lock (Electrical Part)](https://www.youtube.com/watch?v=-9xfUpix2Qk&t=10s)
+  [Fingerprint lock (Electrical Part)](https://www.youtube.com/watch?v=gpXuEghz1zc&t=151s)
+  [Pass code lock (Mechanical Part)](https://www.youtube.com/watch?v=1LUj7gRxcqU&t=19s)
+
+
 
 
 # Links 
