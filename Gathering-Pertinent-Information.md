@@ -25,3 +25,32 @@ An electric automobile industry and furniture company are conducting a contest t
 * Many electromechanical locks are designed for field troubleshooting, but are not designed for field repair. They may require replacement instead of repair.
 * It requires low break-in force, and requires continuous power supply in order to maintain the locked state, higher power consumption and limited life of the back-up battery.
 
+## Working and Components of an electromechanical lock
+* These electronic door locks can be controlled by a variety of electrical impulse generating equipment. For example access control systems, keypad, card reader and timer. 
+* The locks have sensors with the following monitoring outputs: position of bolt, handle down, request to exit, door status. 
+* The locks can always be opened mechanically through cylinder or thumb turn.
+
+1. Split Spindle
+> Models with split spindle function have an electronically controlled outside handle while the lock always can be opened from the inside handle. This requires a split spindle handle. 
+> The locks can always be opened mechanically by cylinder. 
+> These electronic door locks are automatically deadlocked when the door is closed. 
+> The split spindle function allows for a more convenient usage because the lack of need for a push button to exit.
+
+![](https://www.safetron.com/images/sl5005.jpg)
+
+2. Simple function
+> On these models such as both inside and outside handles are electronically controlled. The locks can always be opened mechanically by cylinder or thumbturn. These electronic door locks are suitable when there’s a demand for extended door control as you can have access control on both entrance and exit.
+
+![](https://www.kls-locks.com/img/cms/solenoid.png)           
+
+3. Double action bolt
+> Models with double action bolt such as are suitable for use where the door requires a push or pull operation. These electronic door locks can be used together with a automatic swing door operator. Safetron SL 530 is the only lock on the market with double action bolt which is approved for use in fire rated doors. They can also be operated together with emergency exit device Safetron 791 and 792.
+
+![](https://commercial.schlage.com/content/dam/schlage-commercial/product-images/cylindrical-locks/SCH_ND10_RHO_626_1000x1000_EXT-ASM.png)
+
+
+# Links 
+1. https://www.safetron.com/en/products/electromechanical-locks
+1. https://www.locksmithledger.com/electronics-access-control/article/10252619/benefits-of-electromechanical-locks-for-controlling-access
+1. https://www.assaabloy.com/tz/en/stories/news/electromechanical-&-electric-locks--know-your-options 
+
