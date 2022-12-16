@@ -1,4 +1,4 @@
-# Electromechanical Lock
+# ELECTRO MECHANICAL LOCK
 
 ## Need Statement
 An electric automobile industry and furniture company are conducting a contest to get best looking mechanism for vehicles, doors, tables, drawers etc.
