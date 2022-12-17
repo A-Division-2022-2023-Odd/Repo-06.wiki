@@ -74,8 +74,10 @@ Here are the link to the videos that we are going to be referring to while makin
 > [Fingerprint lock (Electrical Part)](https://www.youtube.com/watch?v=-9xfUpix2Qk&t=10s)
   [Fingerprint lock (Electrical Part)](https://www.youtube.com/watch?v=gpXuEghz1zc&t=151s)
   [Pass code lock (Mechanical Part)](https://www.youtube.com/watch?v=1LUj7gRxcqU&t=19s)
+![IMG_20221216_202339](https://user-images.githubusercontent.com/119519787/208235952-bdcbe1be-90b1-4f05-a089-984b01c30a64.jpg)
 
 
+![IMG_20221216_202339](https://user-images.githubusercontent.com/119519787/208235962-8db6977c-23a8-4633-a152-81c3cf4d000c.jpg)
 
 
 # Links 
