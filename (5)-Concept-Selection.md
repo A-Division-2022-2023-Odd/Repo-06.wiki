@@ -1,4 +1,4 @@
-### Assign weights to the objectives
+# Assign weights to the objectives
 |Obejectives|Weights|
 |-----------|-------|
 |Safety|4|
@@ -7,7 +7,7 @@
 |Looks/Aesthetic|2|
 |Cost|1|
 
-### Pugh chart for the 4 alternative designs shown in figures
+# Pugh chart for the 4 alternative designs shown in figures
 |Design objectives|Weights|Concept 1|Concept 2|Concept 3|Concept 4|
 |-----------------|-------|---------|---------|---------|---------|
 |Safety|4|-|Datum|--|++|
@@ -29,6 +29,7 @@ Concept 3
 Concept 4
 ![image](https://user-images.githubusercontent.com/119519787/209192518-70a32879-5cb5-4579-b7c7-16ad3185df5c.png)
 
+# Justifications
 
 |Design No. | Objective | Score Allocated | Justification for the Score|
 |-----------|-----------|-----------------|----------------------------|
@@ -52,6 +53,7 @@ Concept 4
 | |Durability | 0 | The fingerprint sensor might wear off|
 | |Looks/Aesthetics | + | Elegant|
 | |Cost | -- | Fingerprint sensors are expensive| 
+
 
 
 ![flow chart](https://user-images.githubusercontent.com/119512278/209183119-20ea56a3-40ea-4e1a-a559-c56345e9a60a.jpg)
