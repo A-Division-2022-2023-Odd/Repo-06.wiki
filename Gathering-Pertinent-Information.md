@@ -19,6 +19,7 @@ An electric automobile industry and furniture company are conducting a contest t
 *  Some electromechanical locks provide dual purposes to control access and to be a time clock to know exactly when persons arrive. Some electromechanical locks and operating software enable companies to determine the time and attendance of personnel.
 * Electromechanical locks can be master keyed (programmed) to operate all of the locks each user requires in order to do their jobs. If the locks are networked, the programming is at a central computer. If not networked, each lock must be programmed for each user.
 * Electromechanical locks can provide remote access as well as one-time user codes for a single use by an authorized individual. A one-time user code is designed for single access and can be programmed to expire if the code has not been entered with a specified period of time.
+* When it comes to car security, it’s important to add layers of security as opposed to just one type, like a [steering wheel] lock, for example. Don’t get us wrong, the steering wheel lock can aid in preventing your car from being stolen, but it’s not without its flaws. Ultimately, we wondered if steering wheel locks really serve their purpose.
 
 ## Disadvantages of an Electromechanical lock
 * The disadvantage is that mechanical locks are usually easier to make repairs and less expensive to replace.
