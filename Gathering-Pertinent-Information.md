@@ -58,26 +58,32 @@ Reading Head to data Output. Few of Biometric EM locks other than fingerprint ca
 
 ## Components to use in our project
 1. Arduino mother board
-1. Fingerprint Scanner (Electrical Part)
+1. MPU 6050
 1. Wires and cables
-1. Combination lock (Mechanical Part)
-1. MDF Board
 1. Pneumatic actuator Servo Motor
 1. Solenoid lock
 1. Transistor
-1. 4x4 Matrix membrane type keypad
+
 
 ## Idea or Execution of the plan
 
 Here are the link to the videos that we are going to be referring to while making the Electromechanical lock 
+https://youtu.be/mzwovYcozvI
+https://youtube.com/shorts/HOeZ9vCm4R8?feature=share
 
-> [Fingerprint lock (Electrical Part)](https://www.youtube.com/watch?v=-9xfUpix2Qk&t=10s)
-  [Fingerprint lock (Electrical Part)](https://www.youtube.com/watch?v=gpXuEghz1zc&t=151s)
-  [Pass code lock (Mechanical Part)](https://www.youtube.com/watch?v=1LUj7gRxcqU&t=19s)
+
 ![IMG_20221216_202339](https://user-images.githubusercontent.com/119519787/208235952-bdcbe1be-90b1-4f05-a089-984b01c30a64.jpg)
 
 
 ![IMG_20221216_202339](https://user-images.githubusercontent.com/119519787/208235962-8db6977c-23a8-4633-a152-81c3cf4d000c.jpg)
+
+## MPU6050 Gyro/Accelerometer Sensor
+The sensor contains a MEMS accelerometer and a MEMS gyro in a single chip. It is very accurate, as it contains a 16-bits analog to digital conversion hardware for each channel. Therefor it captures the x, y, and z channel at the same time. The sensor uses the I2C-bus to interface with the Arduino.
+
+The MPU6050 consist of 3-axis Accelerometer with Micro Electro Mechanical (MEMs) technology. It used to detect the angle of tilt or inclination along the X, Y, and Z axes as shown in the below figure.
+
+![](https://how2electronics.com/wp-content/uploads/2018/06/3_Angle_of_Inclination-300x265.png)
+
 
 
 # Links 
