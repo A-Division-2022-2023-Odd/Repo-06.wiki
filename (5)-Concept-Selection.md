@@ -16,6 +16,7 @@
 |Looks/Aesthetic|2|+|Datum|+|+|
 |Cost|1|+|Datum|+|--|
 |Score(+)| |3|0|16|15|
+
 Concept 1
 ![image](https://user-images.githubusercontent.com/119519787/209192266-1be8ea49-3e7d-47f1-b06a-39dedfaa3fa4.png)
 
@@ -31,7 +32,7 @@ Concept 4
 
 |Design No. | Objective | Score Allocated | Justification for the Score|
 |-----------|-----------|-----------------|----------------------------|
-|1| Safety | - | Possibility of the third pperson figuring ou the motion gesture is high|
+|1| Safety | - | Possibility of the third person figuring out the motion gesture is high|
 | | Ease of Use | - | The IR sensor is not always accurate|
 | | Durability | 0 | The sensor may easily be damaged due to external factors|
 | | Looks/Aesthetics | + | Elegant|
@@ -45,12 +46,12 @@ Concept 4
 | |Ease of Use | ++ | It's pretty easy to use|
 | |Durability | 0 | Passcode locks are pretty durable|
 | |Looks/Aesthetics | + | Elegant|
-| |Cost |+ | CHeap|
-|4| Safety | ++ | Biometrics hard to hack|
+| |Cost |+ | Cheap|
+|4| Safety | ++ | Biometrics, hard to hack|
 | |Ease of Use | + | Very easy to use|
 | |Durability | 0 | The fingerprint sensor might wear off|
 | |Looks/Aesthetics | + | Elegant|
-| |Cost | -- |  
+| |Cost | -- | Fingerprint sensors are expensive| 
 
 
 ![flow chart](https://user-images.githubusercontent.com/119512278/209183119-20ea56a3-40ea-4e1a-a559-c56345e9a60a.jpg)
