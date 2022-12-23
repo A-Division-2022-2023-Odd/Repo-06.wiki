@@ -116,6 +116,6 @@ Here are the link to the videos that we are going to be referring to while makin
 1. https://www.safetron.com/en/products/electromechanical-locks
 1. https://www.locksmithledger.com/electronics-access-control/article/10252619/benefits-of-electromechanical-locks-for-controlling-access
 1. https://www.assaabloy.com/tz/en/stories/news/electromechanical-&-electric-locks--know-your-options 
-
+1. https://youtu.be/gpXuEghz1zc
 
 
