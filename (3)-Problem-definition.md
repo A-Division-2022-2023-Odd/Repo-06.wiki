@@ -5,7 +5,7 @@
 |1|What do you want to use your Electromechanical lock for?| I want a lock for my steering wheel|Function|
 |2|What is your expected budget?| About 5000 rs.|Constraint|
 |3|How much do you want you lock to weigh?| It should be light weight|Objective|
-|4|Would you like a biometric lock?| No|Function|
+|4|Would you like a biometric lock?| No although i wouldn't mind it|Function|
 |5|What kind of quality are you looking for?| I want a safe and good quality lock.|Objective|
 |6|Do you want an option to connect the lock to your phone?|No|Function|
 |7|What color do you want your lock to be?|Black|Constraint|
@@ -14,11 +14,11 @@
 |10|Any specific amount of time you want the lock to work?|1 year atleast|Constraint|
 |11|Do you want a recovery mechanism if you forget the password?|No|Function|
 |12|Do you want a security notification when anyone unlocks the wheel?|No|Function|
-|13|Do you want it to automatically lock itself?|No, I want it to be completely Manual except for the locking part|Function|
+|13|Do you want it to automatically lock itself?|No, I want it to be completely Manual except for the locking part|Objecytive|
 |14|How strong do you want the lock to be?|I want it to be Durable|Objective|
 
 ## Problem Definition
-
+The design is to be semi-automatic, safe and a pretty durable lock. The steering wheel lock is to be fixed, that is not portable. The looks/aesthetics of the lock is least of his priority. The user's budget is about 5000 rupees and he wants it to be black in color with a minimum warranty of 1 year. He just wants his steering wheel to lock with no connection to phone regarding third party information, no recovery mechanisms if the passcode is forgotten and he also doesn't want it to include a biometric lock system although he wouldn't mind having one.
 
 
 
