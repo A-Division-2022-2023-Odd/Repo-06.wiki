@@ -14,6 +14,23 @@
 
 ![Screenshot_20221222_224357](https://user-images.githubusercontent.com/119315594/209189754-cd551fe8-e95b-4105-b72d-3593b8923ec7.png)
 
+# Photo's Concept
+
+## Concept 1
+
+![image](https://user-images.githubusercontent.com/119519787/209192266-1be8ea49-3e7d-47f1-b06a-39dedfaa3fa4.png)
+
+## Concept 2
+
+![image](https://user-images.githubusercontent.com/119519787/209299216-5c0174af-f4af-4384-8589-b3c39a9a7a21.png)
+
+## Concept 3
+
+![image](https://user-images.githubusercontent.com/119519787/209192449-4cb3a51c-3da1-40fa-a102-d481b091bf6c.png)
+
+## Concept 4
+
+![image](https://user-images.githubusercontent.com/119519787/209192518-70a32879-5cb5-4579-b7c7-16ad3185df5c.png)
 
 
 
