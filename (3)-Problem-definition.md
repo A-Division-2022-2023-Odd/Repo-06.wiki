@@ -12,10 +12,22 @@
 |8|Do you want your lock to be portable or fixed?|I want it to be fixed|Objective|
 |9|Do you want your lock to look any particular way?| No, the looks of the lock is the least of my priority.|Objective|
 |10|Any specific amount of time you want the lock to work?|1 year atleast|Constraint|
-|11|Do you want a recovery mechanism if you forget the password?|No|Function|
-|12|Do you want a security notification when anyone unlocks the wheel?|No|Function|
-|13|Do you want it to automatically lock itself?|No, I want it to be completely Manual except for the locking part|Objecytive|
-|14|How strong do you want the lock to be?|I want it to be Durable|Objective|
+|11|Do you want a passcode lock?|I wouldnt mind any kind of locking/unlocking mechanism as long it locks the steering wheel securely|
+|12|Do you want a recovery mechanism if you forget the password?|No|Function|
+|13|Do you want a security notification when anyone unlocks the wheel?|No|Function|
+|14|Do you want it to automatically lock itself?|No, I want it to be completely Manual except for the locking part|Objecytive|
+|15|How strong do you want the lock to be?|I want it to be Durable|Objective|
+
+## Basic survey and requirements:
+|Sl no.|Observations from survey|Requirements|
+|------|------------------------|------------|
+|1|Portability|It should be fixed|
+|2|Lock/Unlock mechanism|User said he's fine with either biometrics, passcode lock or etc.|
+|3|Warranty|1 year|
+|4|Color|Black|
+|5|Weight|It should be light weight|
+|6|Cost|About 5000 rupees|
+|7|Durability|It should be durable and lock the wheel securely|
 
 ## Problem Definition
 The design is to be semi-automatic, safe and a pretty durable lock. The steering wheel lock is to be fixed, that is not portable. The looks/aesthetics of the lock is least of his priority. The user's budget is about 5000 rupees and he wants it to be black in color with a minimum warranty of 1 year. He just wants his steering wheel to lock with no connection to phone regarding third party information, no recovery mechanisms if the passcode is forgotten and he also doesn't want it to include a biometric lock system although he wouldn't mind having one.
