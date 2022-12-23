@@ -19,23 +19,6 @@
 |Score (-) |   | -12 | 0 | -8 | -8 |
 |Total |   | -9 | 0 | 8 | 7|
 
-
-
-Concept 1
-![image](https://user-images.githubusercontent.com/119519787/209192266-1be8ea49-3e7d-47f1-b06a-39dedfaa3fa4.png)
-
-
-Concept 2
-![image](https://user-images.githubusercontent.com/119519787/209192368-ecfbd186-139b-4409-a0b1-bfac0fe4c1bf.png)
-
-
-Concept 3
-![image](https://user-images.githubusercontent.com/119519787/209192449-4cb3a51c-3da1-40fa-a102-d481b091bf6c.png)
-
-
-Concept 4
-![image](https://user-images.githubusercontent.com/119519787/209192518-70a32879-5cb5-4579-b7c7-16ad3185df5c.png)
-
 # Justifications
 
 |Design No. | Objective | Score Allocated | Justification for the Score|
