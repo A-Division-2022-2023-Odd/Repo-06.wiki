@@ -68,7 +68,8 @@ Cams can be classified into the following three types based on their shapes. The
 * Plate or disk cams: Plate or disk cams are the simplest and most common type of cam. A plate cam is illustrated in figure 3 (a). This type of cam is formed on a disk or plate. The radial distance from the center of the disk is varied throughout the circumference of the cam. Allowing a follower to ride on this outer edge gives the follower a radial motion.
 * Cylindrical or drum cam: A cylindrical or drum cam is illustrated in figure 3 (b). This type of cam is formed on a cylinder. A groove is  cut into the cylinder, with a varying location along the axis of rotation. Attaching a follower that rides in the groove gives the follower motion along the axis of rotation.
 * Linear cam: A linear cam is illustrated in figure 3 (c). This type of cam is formed on a translated block. A groove is cut into the block with a distance that varies from the plane of translation. Attaching a follower that rides in the groove gives the follower motion perpendicular to the plane of translation.
-![](https://mechanicalengineering.blog/wp-content/uploads/2015/12/cam-types.png
+
+![](https://mechanicalengineering.blog/wp-content/uploads/2015/12/cam-types.png)
 
 ## Working of Linkage Mechanisms
 (1) When the ignition key is in the ACC or ON position When the ignition key is in the ACC or ON position, the lock stopper and lock bar are pushed to the right by the cam of the camshaft. The lock release lever therefore falls into the groove in the lock stopper, preventing the lock stopper and lock bar from moving to the left, and thus preventing the steering wheel from being locked while the vehicle is being driven.
@@ -100,9 +101,12 @@ A steering linkage is a combination of the rods and arms that transmit the movem
 ## Idea or Execution of the plan
 
 Here are the link to the videos that we are going to be referring to while making the Electromechanical lock 
-https://youtu.be/mzwovYcozvI
-https://youtube.com/shorts/HOeZ9vCm4R8?feature=share
-Steering Lock
+
+* [Tower Bolt to Aurdino Coding](https://youtu.be/9ccDY5Q9jQM)
+* [MPU6050 to aurdino angle code](https://youtu.be/U7lf_E79j7Q)
+* https://youtu.be/mzwovYcozvI
+* https://youtube.com/shorts/HOeZ9vCm4R8?feature=share
+
 
 
 
