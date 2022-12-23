@@ -30,7 +30,7 @@
 |7|Durability|It should be durable and lock the wheel securely|
 
 ## Problem Definition
-The design is to be semi-automatic, safe and a pretty durable lock. The steering wheel lock is to be fixed, that is not portable. The looks/aesthetics of the lock is least of his priority. The user's budget is about 5000 rupees and he wants it to be black in color with a minimum warranty of 1 year. He just wants his steering wheel to lock with no connection to phone regarding third party information, no recovery mechanisms if the passcode is forgotten and he also doesn't want it to include a biometric lock system although he wouldn't mind having one.
+The design is to be semi-automatic, safe and a pretty durable lock. The steering wheel lock is to be fixed, that is not portable. The looks/aesthetics of the lock is least of his priority. The user's budget is about 5000 rupees and he wants it to be black in color with a minimum warranty of 1 year. He just wants his steering wheel to lock with no connection to phone regarding third party information, he doesn't want any particular way to unlock/lock the steering wheel (i.e, biometrics, passcode lock etc) and that he would be fine with anything as long as it securely stays put, he also doesn't want a recovery mechanism in case he forgets his password. 
 
 
 
