@@ -1,5 +1,5 @@
 # Motor and Adaptor sizing
-## Motor sizing
+## **Motor sizing**
 
 Volume of our model - 3095.77 cm^3
 
@@ -21,9 +21,9 @@ Distance between wheel and gear is 7.5 cm
 
 T=3.555 kg/cm^3
 
-We have to use 60 RPM , 12V centre shaft DC geared motor
+___We have to use 60 RPM , 12V centre shaft DC geared motor___
 
-60 RPM 12V Low noise DC motor with metal gears - Grade A
+___60 RPM 12V Low noise DC motor with metal gears - Grade A___
 
 ## Adaptor sizing
 
