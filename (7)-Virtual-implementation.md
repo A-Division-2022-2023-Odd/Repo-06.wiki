@@ -14,4 +14,32 @@
 |7|Nuts and Bolts||To fix the position of base and steering wheel|17||
 # Motor and Adaptor sizing
 ## Motor sizing
+Volume of our model - 3095.77 cm^3
+
+mass=volume x density
+
+m=3095.77 x 0.048
+
+m=0.14715 kg
+
+F=mg
+
+F=0.14715 x 9.8
+
+F=1.442 N
+
+T=(F x r x 1.5)/9.8
+
+Distance between wheel and gear is 7.5 cm
+
+T=1.655 kg/cm^3
+
+We have to use 150 rpm , 12V centre shaft DC geared motor
+
 ## Adaptor sizing
+
+|Component|Voltage|Current|
+|---------|-------|-------|
+|Arduino Mega|12V|100mA|
+|DC motor 150 rpm|12V|350mA|
+
