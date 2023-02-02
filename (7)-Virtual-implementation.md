@@ -1,10 +1,15 @@
 # 3-d Model
 #  Circuit Diagram
+![circuit diagram](https://user-images.githubusercontent.com/119307391/216312380-205fd5bf-022a-4e0f-b5b7-458599e983f6.png)
+
 # Flowchart
-![Screenshot (4)](https://user-images.githubusercontent.com/119307391/213400264-1b68fa14-fefe-41fa-bd4e-452165167cd4.png)
+![Screenshot (8)](https://user-images.githubusercontent.com/119307391/216312381-c268a925-057d-41c4-af93-627a10094467.png)
+
 # Bills of Materials
 |Sl no.|Name of the consumable|Specification|Description of the part|Quantity required|Fabrication|
-|------|----------------------|-------------|-----------------------|-----------------|-----------|
+|------|----------------------|-------------|------------
+![Screenshot (8)](https://user-images.githubusercontent.com/119307391/216312023-a137ce7f-fec3-4c62-bad7-891eeb191092.png)
+-----------|-----------------|-----------|
 |1|DC motor|55g 39.5mm x 20.5mm x 40.7mm|Enables steering wheel rotation|1|-|
 |2|Foam sheets|25cm x 20cm x 1.5cm|Base|9|-|
 |3|Acrylic Sheets|25cm x 20cm x 1.5cm|Base|7|-|
