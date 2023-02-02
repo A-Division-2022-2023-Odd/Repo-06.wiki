@@ -13,7 +13,7 @@
 # Bills of Materials
 |Sl no.|Name of the consumable|Specification|Description of the part|Quantity required|Fabrication|
 |------|----------------------|-------------|-----------------------|-----------------|-----------|
-|1|DC motor|55g 39.5mm x 20.5mm x 40.7mm|Enables steering wheel rotation|3|-|
+|1|DC motor|55g 39.5mm x 20.5mm x 40.7mm|Enables wheel and towerbolt rotation|3|-|
 |2|Foam sheets|25cm x 20cm x 1.5cm|Base|14|-|
 |3|Buzzer/Alarm||Detection of locking mechanism|1||
 |4|Jumper wires||Aluminium|16||
