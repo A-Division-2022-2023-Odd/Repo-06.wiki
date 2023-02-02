@@ -12,6 +12,7 @@
 |5|Jumper wires||Aluminium|16||
 |6|Tower bolt|3 inches|Inhibits movement of steering wheel and thus locking it|1|| 
 |7|Nuts and Bolts||To fix the position of base and steering wheel|17||
+|8|Fingerprint Sensor||For locking mechanism|1||
 # Motor and Adaptor sizing
 ## Motor sizing
 Volume of our model - 3095.77 cm^3
