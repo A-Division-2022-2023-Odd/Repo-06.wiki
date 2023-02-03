@@ -1,4 +1,4 @@
-> # Motor and Adaptor sizing
+# Motor and Adaptor sizing
 ## **Motor sizing**
 
 Volume of our model - 15.95 cm^3
