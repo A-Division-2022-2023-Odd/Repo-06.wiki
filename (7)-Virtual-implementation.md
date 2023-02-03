@@ -22,4 +22,4 @@
 |5|Tower bolt|3 inches|Inhibits movement of wheels and thus locking it|1|| 
 |6|Nuts and Bolts|M5 30mm|To fix the position of base and steering wheel|17||
 |7|Fingerprint Sensor||For locking mechanism|1||
-|8|IR sensor||For sensing|1||
+|8|IR sensor and LED||For sensing|1||
