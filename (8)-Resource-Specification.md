@@ -1,25 +1,25 @@
-# Motor and Adaptor sizing
+> # Motor and Adaptor sizing
 ## **Motor sizing**
 
-Volume of our model - 3095.77 cm^3
+Volume of our model - 762.56 cm^3
 
 mass=volume x density
 
-m=3095.77 x 0.048
+m=762.56 x 0.048
 
-m=0.14715 kg
+> m=0.366 kg`
 
 F=mg
 
-F=0.14715 x 9.8
+F=0.366 x 9.8
 
-F=1.442 N
+F=3.5868 N
 
 T=(F x r x 1.5)/9.8
 
 Distance between wheel and gear is 7.5 cm
 
-T=3.555 kg/cm^3
+> T=3.555 kg/cm^3
 
 ___We have to use 60 RPM , 12V centre shaft DC geared motor___
 
