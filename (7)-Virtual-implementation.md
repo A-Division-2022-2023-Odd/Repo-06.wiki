@@ -17,6 +17,6 @@
 |2|Foam sheets|25cm x 20cm x 1.5cm|Base|14|-|
 |3|Buzzer/Alarm||Detection of locking mechanism|1||
 |4|Jumper wires||Aluminium|16||
-|5|Tower bolt|3 inches|Inhibits movement of steering wheel and thus locking it|1|| 
+|5|Tower bolt|3 inches|Inhibits movement of wheels and thus locking it|1|| 
 |6|Nuts and Bolts||To fix the position of base and steering wheel|17||
 |7|Fingerprint Sensor||For locking mechanism|1||
