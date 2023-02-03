@@ -27,7 +27,7 @@ ___60 RPM 12V Low noise DC motor with metal gears - Grade A___
 
 ## Adaptor sizing
 
-|Component|Voltage|Current|
-|---------|-------|-------|
-|Arduino Mega|12V|100mA|
-|DC motor 60 rpm|12V|350mA|
+|Component|Voltage|Current|Current*Factor of Safety|
+|---------|-------|-------|------------------------|
+|Arduino Mega|12V|100mA|120mA|
+|DC motor 60 rpm|12V|1050mA|1260mA|
