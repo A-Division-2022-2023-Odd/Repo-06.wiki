@@ -6,8 +6,7 @@
 
 #  Circuit Diagram
 
-![Screenshot_20230203_165616](https://user-images.githubusercontent.com/119315594/216592064-f7368721-9002-48bb-9e75-8a412a872521.png)
-
+![Screenshot_20230203_172943](https://user-images.githubusercontent.com/119315594/216598387-57451557-0bbf-404e-affb-4cc0eb81705d.png)
 
 # Flowchart
 ![Screenshot (8)](https://user-images.githubusercontent.com/119307391/216312381-c268a925-057d-41c4-af93-627a10094467.png)
