@@ -5,7 +5,9 @@
 ![Screenshot_20230203_051855](https://user-images.githubusercontent.com/119315594/216476901-b8c74c4b-3a28-46c8-b023-8648679ac9b5.png)
 
 #  Circuit Diagram
-![Screenshot_20230203_163345](https://user-images.githubusercontent.com/119315594/216587884-d4a3bf60-7169-4328-8f2d-142e92a4974e.png)
+
+![Screenshot_20230203_165616](https://user-images.githubusercontent.com/119315594/216592064-f7368721-9002-48bb-9e75-8a412a872521.png)
+
 
 # Flowchart
 ![Screenshot (8)](https://user-images.githubusercontent.com/119307391/216312381-c268a925-057d-41c4-af93-627a10094467.png)
