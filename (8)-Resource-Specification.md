@@ -35,3 +35,5 @@ ___60 RPM 12V Low noise DC motor with metal gears - Grade A___
 For Arduino mega 12 Voltage and 100mA*factor of safety(1.2)=120mA is required
 
 For 3 60 rpm DC motors 12 Voltage and 300mA*factor of safety(1.2)*quantity(3)=1080mA i.e. 1.08A is required
+
+> 12V 1.5A Adaptor is required for our model
