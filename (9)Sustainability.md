@@ -58,7 +58,7 @@ Total Embodied Energy = Unit embodied Energy x Weight
 ## Table
 
 |Material|Density(Kg/m^3)|Unit Embodied Energy(MJ/kg)|
-|:-------|    :----:     |         :------:          |
+|:------:|    :----:     |         :------:          |
 |Acrylic Sheet|1200|117|
 |Nuts and Bolts|-|153|
 |Motor clamps|-|153|
@@ -92,5 +92,5 @@ Total Embodied Energy = Unit embodied Energy x Weight
 ## Table
 
 |Material|Density(Kg/m^3)|Unit Embodied Energy(MJ/kg)|
-|:-------|    :----:     |         :------:          |
+|:------:|    :----:     |         :------:          |
 |Polycarbonate Sheet|1200-1220|70-80|
