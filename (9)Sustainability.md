@@ -1,7 +1,7 @@
-# Embodied Energy Calculation
+#Embodied Energy Calculation
 
+![Screenshot_20230227_092411](https://user-images.githubusercontent.com/119315594/221470686-6d213ed5-911a-45e1-8f49-9751471fc156.png)
 
-![Screenshot_20230227_072959](https://user-images.githubusercontent.com/119315594/221454701-c1a17f4e-4d82-46ea-a994-2b4a71578e61.png)
 
 ## Acrylic sheet
 ### Calculations
@@ -27,15 +27,15 @@ Weight = 0.0001 kg
 
 Total Weight = Qty x Weight
 
-             = 6 x 0.0001
+             = 10 x 0.0001
 
-             = 0.0006 Kg
+             = 0.001 Kg
 
 Total Embodied Energy = Unit embodied Energy x Weight
 
-                      = 153 x 0.0006
+                      = 153 x 0.001
 
-                      = 0.0918 MJ
+                      = 0.153 MJ
 
 ## Motor Clamps
 
