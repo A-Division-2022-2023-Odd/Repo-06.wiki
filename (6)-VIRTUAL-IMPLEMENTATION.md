@@ -1,7 +1,11 @@
 # 6.1 3D MODELING
+
 Front View
+
 ![model front view](https://user-images.githubusercontent.com/119315594/216476849-6131c715-140a-499a-97ac-0cb4d1c2f755.png)
+
 Top View
+
 ![Screenshot_20230203_051855](https://user-images.githubusercontent.com/119315594/216476901-b8c74c4b-3a28-46c8-b023-8648679ac9b5.png)
 
 # 6.2 CIRCUIT DIAGRAM 
