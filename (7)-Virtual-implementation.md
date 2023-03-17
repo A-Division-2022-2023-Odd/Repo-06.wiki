@@ -17,11 +17,10 @@
 # Bills of Materials
 |Sl no.|Name of the consumable|Specification|Description of the part|Quantity required|Fabrication|
 |------|----------------------|-------------|-----------------------|-----------------|-----------|
-|1|DC motor|55g 39.5mm x 20.5mm x 40.7mm|Enables wheel and towerbolt rotation|3|-|
-|2|Foam sheets|25cm x 20cm x 1.5cm|Base|9|-|
-|3|Buzzer/Alarm||Detection of locking mechanism|1||
+|1|DC motor|10 RPM and 30 RPM|Enables wheel and gear rotation rotation|3|-|
+|2|Foam sheets|3mm|Base|3|-|
+|3|Acrylic sheet|250mm x 150mm x 6mm|Chasis|1||
 |4|Jumper wires||Aluminium|16||
-|5|Tower bolt|3 inches|Inhibits movement of wheels and thus locking it|1|| 
-|6|Nuts and Bolts|M5 30mm|To fix the position of base and steering wheel|17||
-|7|Fingerprint Sensor||For locking mechanism|1||
-|8|IR sensor and LED||For sensing|1||
+|5|Nuts and Bolts|M5 30mm|To fix the position of base, wheels and rack and pinion|6||
+|6|Fingerprint Sensor||For locking mechanism|1||
+
