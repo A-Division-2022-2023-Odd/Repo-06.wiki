@@ -88,24 +88,31 @@ A steering linkage is a combination of the rods and arms that transmit the movem
 
 ![image](https://user-images.githubusercontent.com/119512278/209097742-c71afc2d-a986-427d-b7ce-3472746d416c.png)
 
+## Rack and pinion Mechanism
+
+Rack and [pinion](https://www.globalspec.com/ds/879/areaspec/type_pinion) gears are used to convert rotation into linear motion. The flat, toothed part is the rack and the gear is the pinion. A piston coaxial to the rack provides hydraulic assistance force, and an open centered rotary valve controls the assist level. A rack and pinion gears system is composed of two gears. The normal round gear is the pinion gear and the straight or flat gear is the rack. The rack has teeth cut into it and they mesh with the teeth of the pinion gear.
+
+![image](https://user-images.githubusercontent.com/119315594/225927147-196aac17-2024-4502-860e-c9591ec38eaa.png)
+
+A ring and pinion gear is the differential's critical point of power transfer. A ring and pinion gear set is one of the simplest performance modifications that can be performed on a vehicle. The most common reason to change ring and pinion ratios from the original equipment is to retain power when bigger tires are put on a vehicle. The torque can be increased by a ratio change when there is enhanced pulling or higher take off power from a dead start. A well designed mechanism such as the rack and pinion gears save effort and time.
+
 
 ## Components to use in our project
-1. Arduino mother board
-1. MPU 6050
+1. Arduino 2560 mother board
+1. Fingerprint Sensor
 1. Wires and cables
-1. Pneumatic actuator Servo Motor
-1. Tower bolt
-1. Transistor
+1. DC Motor
+1. HC05 Bluetooth Module
 
 
 ## Idea or Execution of the plan
 
 Here are the link to the videos that we are going to be referring to while making the Electromechanical lock 
 
-* [Tower Bolt to Aurdino Coding](https://youtu.be/9ccDY5Q9jQM)
-* [MPU6050 to aurdino angle code](https://youtu.be/U7lf_E79j7Q)
-* https://youtu.be/mzwovYcozvI
-* https://youtube.com/shorts/HOeZ9vCm4R8?feature=share
+* [Arduino and Fingerprint sensor ](https://www.youtube.com/watch?v=6rK-PJJdtX4)
+* [Wheel control with Bluetooth](https://www.youtube.com/watch?v=hI0UBvpuRTw)
+* [Fingerprint and DC motor ](https://www.youtube.com/shorts/0xZ9b-ldq6w)
+
 
 
 
@@ -117,5 +124,5 @@ Here are the link to the videos that we are going to be referring to while makin
 1. https://www.locksmithledger.com/electronics-access-control/article/10252619/benefits-of-electromechanical-locks-for-controlling-access
 1. https://www.assaabloy.com/tz/en/stories/news/electromechanical-&-electric-locks--know-your-options 
 1. https://youtu.be/gpXuEghz1zc
-
+1. https://www.globalspec.com/learnmore/motion_controls/power_transmission/gears/rack_pinion_gears
 
