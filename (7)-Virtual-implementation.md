@@ -18,8 +18,8 @@
 |Sl no.|Name of the consumable|Specification|Description of the part|Quantity required|Fabrication|
 |------|----------------------|-------------|-----------------------|-----------------|-----------|
 |1|DC motor|10 RPM and 30 RPM|Enables wheel and gear rotation rotation|3|-|
-|2|Foam sheets|3mm|Base|3|-|
-|3|Acrylic sheet|250mm x 150mm x 6mm|Chasis|1||
+|2|Foam sheets|3mm|Base|3|Sanding|
+|3|Acrylic sheet|250mm x 150mm x 6mm|Chasis|1|Laser cutting|
 |4|Jumper wires||Aluminium|16||
 |5|Nuts and Bolts|M5 30mm|To fix the position of base, wheels and rack and pinion|6||
 |6|Fingerprint Sensor||For locking mechanism|1||
