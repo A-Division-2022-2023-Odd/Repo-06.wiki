@@ -19,6 +19,7 @@
 # 6.4 BILLS OF MATERIALS (BOM)
 
 > Sprint 1 
+
 |Sl no.|Name of the consumable|Specification|Description of the part|Quantity required|Fabrication|
 |------|----------------------|-------------|-----------------------|-----------------|-----------|
 |1|DC motor|10 RPM |Enables gear rotation rotation|3|-|
@@ -27,6 +28,7 @@
 |4|Nuts and Bolts|M5 30mm|To fix the position of base, wheels and rack and pinion|6||
 
 > Sprint 2
+
 |Sl no.|Name of the consumable|Specification|Description of the part|Quantity required|Fabrication|
 |------|----------------------|-------------|-----------------------|-----------------|-----------|
 |1|DC motor|Two 30 RPM |Enables wheel rotation rotation|3|-|
