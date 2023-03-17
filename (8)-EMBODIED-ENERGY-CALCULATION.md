@@ -1,10 +1,10 @@
-# Embodied Energy Calculation
+# 8.1 Embodied Energy Calculation
 
 ![Screenshot_20230227_092411](https://user-images.githubusercontent.com/119315594/221470686-6d213ed5-911a-45e1-8f49-9751471fc156.png)
 
 
-## 8.1 ACRYLIC SHEET
-### 8.11 CALCULATIONS
+## 8.11 ACRYLIC SHEET
+__** CALCULATIONS**__
 Volume = 0.25 x 0.15 x 0.006 = 0.000225m^3    
                                 
 Weight = Density x Volume
@@ -19,9 +19,9 @@ Total Embodied Energy = Unit embodied Energy x Weight
 
                       = 31.59 MJ
 
-## 8.2 NUTS AND BOLTS
+## 8.12 NUTS AND BOLTS
 
-### 8.21 CALCULATIONS
+_**CALCULATIONS**_
 
 Weight = 0.0001 kg
 
@@ -37,9 +37,9 @@ Total Embodied Energy = Unit embodied Energy x Weight
 
                       = 0.153 MJ
 
-## 8.3 MOTOR CLAMPS
+## 8.13 MOTOR CLAMPS
 
-### 8.31 CALCULATIONS
+_**CALCULATIONS**_
 
 Weight = 0.023 kg
 
@@ -55,7 +55,7 @@ Total Embodied Energy = Unit embodied Energy x Weight
 
                       = 21.114 MJ
 
-## 8.4 TABLE
+## 8.14 TABLE
 
 |Material|Density(Kg/m^3)|Unit Embodied Energy(MJ/kg)|
 |:------:|    :----:     |         :------:          |
@@ -65,7 +65,7 @@ Total Embodied Energy = Unit embodied Energy x Weight
 
  
 
-# 8.5 EMBODIED ENERGY CALCULATION(ALTERNATE MATERIALS)
+# 8.2 EMBODIED ENERGY CALCULATION(ALTERNATE MATERIALS)
 
 _**The alternate material for Acrylic sheet is a Polycarbonate sheet of the same dimensions.**_
 
@@ -73,9 +73,9 @@ _**The alternate material for Acrylic sheet is a Polycarbonate sheet of the same
 ![Screenshot_20230227_071021](https://user-images.githubusercontent.com/119315594/221452853-4ed47dab-32de-4eb7-bac7-f0d159ce38c1.png)
 
 
-## 8.6 POLYCARBONATE SHEET
+## 8.21 POLYCARBONATE SHEET
 
-### 8.61 CALCULATIONS
+_** CALCULATIONS**_
 
 Volume = 0.25 x 0.15 x 0.006 = 0.000225m^3                                    
 
@@ -91,7 +91,7 @@ Total Embodied Energy = Unit embodied Energy x Weight
 
                       = 20.25 MJ
 
-## 8.7 TABLE
+## 8.22 TABLE
 
 |Material|Density(Kg/m^3)|Unit Embodied Energy(MJ/kg)|
 |:------:|    :----:     |         :------:          |
