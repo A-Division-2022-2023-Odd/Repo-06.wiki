@@ -19,7 +19,7 @@
 |Score (-) |   | -12 | 0 | -8 | -8 |
 |Total |   | -9 | 0 | 8 | 7|
 
-#  5.1 JUSTIFICATIONS FOR SCORE GIVEN
+##  5.1 JUSTIFICATIONS FOR SCORE GIVEN
 
 |Design No. | Objective | Score Allocated | Justification for the Score|
 |-----------|-----------|-----------------|----------------------------|
@@ -44,7 +44,7 @@
 | |Looks/Aesthetics | + | Elegant|
 | |Cost | -- | MPU 6050 board is expensive| 
 
-#  5.2 SELECTED DESIGN
+##  5.2 SELECTED DESIGN
 
 > Selected design - Design 2
 
@@ -54,15 +54,15 @@
 
 
 
-# 5.3 PRODUCT ARCHITECTURE
+## 5.3 PRODUCT ARCHITECTURE
 
-# 5.4 FUNCTION CLUSTERING
+## 5.4 FUNCTION CLUSTERING
 
 ![Screenshot 2023-03-17 200508](https://user-images.githubusercontent.com/119315594/225935154-38326101-9b84-4801-bdde-03577b762f47.png)
 
 
 
-#   5.5 INTERACTION BETWEEN SUBSYSTEMS
+## 5.5 INTERACTION BETWEEN SUBSYSTEMS
 
 |Sl no.|Sub Systems|
 |-------|-----------------|
