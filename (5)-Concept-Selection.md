@@ -28,35 +28,41 @@
 | | Durability | 0 | The sensor may easily be damaged due to external factors|
 | | Looks/Aesthetics | + | Elegant|
 | | Cost | + | The IR sensor is pretty cheap|
-|2| Safety | Datum | MPU6050 is connected to a key which is pretty safe|
-| |Ease of Use | Datum | The wheel unlocks/locks if it is rotated in a certain angle|
-| |Durability | Datum | Since it's directly connected to steering wheel we consider this deign to be the most  durable|
+|2| Safety | Datum | Biometric locks are always the most secure locks|
+| |Ease of Use | Datum | Fingerprint recognition|
+| |Durability | Datum | Durable|
 | |Looks/Aesthetics | Datum | Elegant|
-| |Cost | Datum | The MPU6050 board is affordable|
+| |Cost | Datum | The Fingerprint sensor is affordable|
 |3| Safety | -- | Pincodes can easily be hacked|
 | |Ease of Use | ++ | It's pretty easy to use|
 | |Durability | 0 | Passcode locks are pretty durable|
 | |Looks/Aesthetics | + | Elegant|
 | |Cost |+ | Cheap|
-|4| Safety | ++ | Biometrics, hard to hack|
+|4| Safety | ++ | MPU6050 is connected to a key which is pretty safe|
 | |Ease of Use | + | Very easy to use|
-| |Durability | 0 | The fingerprint sensor might wear off|
+| |Durability | 0 | The MPU 6050 has a possibility of malfunctioning|
 | |Looks/Aesthetics | + | Elegant|
-| |Cost | -- | Fingerprint sensors are expensive| 
+| |Cost | -- | MPU 6050 board is expensive| 
 
 ### Selected design - Design 2
+
+![concept 2](https://user-images.githubusercontent.com/119315594/225936342-592d555c-b1c5-495e-92b3-bb0dd4288b2f.jpg)
+
+
 
 # Product Architecture
 
 ## Functional Clustering
 
-![flow chart](https://user-images.githubusercontent.com/119512278/209183119-20ea56a3-40ea-4e1a-a559-c56345e9a60a.jpg)
+![Screenshot 2023-03-17 200508](https://user-images.githubusercontent.com/119315594/225935154-38326101-9b84-4801-bdde-03577b762f47.png)
+
+
 
 ## Subsystem List
 
 |Sl no.|Sub Systems|
 |-------|-----------------|
-|1|Steering Wheel Unit|
+|1|Car Wheel Unit|
 |2|Locking Unit|
 |3|Indication|
 
