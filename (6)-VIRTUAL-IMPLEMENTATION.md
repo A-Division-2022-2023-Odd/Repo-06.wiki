@@ -25,7 +25,20 @@ _**Circuit diagram of combined Subsystems**_
 
 
 # 6.3 FLOW CHART 
-![Screenshot (8)](https://user-images.githubusercontent.com/119307391/216312381-c268a925-057d-41c4-af93-627a10094467.png)
+
+**_LOCKING UNIT_**
+
+![Screenshot 2023-03-17 214008](https://user-images.githubusercontent.com/119315594/225959684-e7215abe-a0fe-4869-8588-5aea0ca44e11.png)
+
+
+**_HANDLING CAR WHEEL UNIT_**
+
+![image](https://user-images.githubusercontent.com/119315594/225959565-37dbf94c-9b99-4a70-82ad-331eab18fff6.png)
+
+**_ALL UNITS COMBINED_**
+
+
+![Screenshot 2023-03-17 220705](https://user-images.githubusercontent.com/119315594/225965266-daad34f0-1535-4f63-832d-9aa4487d517c.png)
 
 
 
