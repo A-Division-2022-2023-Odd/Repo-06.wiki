@@ -141,6 +141,8 @@ For 3 60 rpm DC motors 12 Voltage and 300mA*factor of safety(1.2)*quantity(3)=10
 
 # 6.6 3D MODEL
 
+**_PARTS .ipt FILES_**
+
 [clamp.zip](https://github.com/A-Division-2022-2023-Odd/Repo-06/files/11003826/clamp.zip)
 
 [gear.zip](https://github.com/A-Division-2022-2023-Odd/Repo-06/files/11003829/gear.zip)
