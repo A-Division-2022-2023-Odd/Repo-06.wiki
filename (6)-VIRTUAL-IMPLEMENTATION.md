@@ -1,15 +1,24 @@
 # 6.1 3D MODELING
 
-Front View
+_**Front View**_
 
 ![model front view](https://user-images.githubusercontent.com/119315594/216476849-6131c715-140a-499a-97ac-0cb4d1c2f755.png)
 
-Top View
+_**Top View**_
 
 ![Screenshot_20230203_051855](https://user-images.githubusercontent.com/119315594/216476901-b8c74c4b-3a28-46c8-b023-8648679ac9b5.png)
 
 # 6.2 CIRCUIT DIAGRAM 
 
+_**Circuit diagram of Subsystem 1 (Handling Car Wheel Movement unit)**_
+
+![Screenshot 2023-03-17 212425](https://user-images.githubusercontent.com/119315594/225955714-14e55aa6-d328-4fec-93fb-3e7e8e960db2.png)
+
+_**Circuit diagram of Subsystem 2 (Locking unit)**_
+
+![Screenshot 2023-03-17 211358](https://user-images.githubusercontent.com/119315594/225955946-9fb1376a-c6be-49fb-b501-e6edc6e815f3.png)
+
+_**Circuit diagram of combined Subsystems**_
 
 ![Screenshot 2023-03-17 190543](https://user-images.githubusercontent.com/119315594/225920282-f67d6904-786c-4f57-b8c8-a759f8c28cdc.png)
 
