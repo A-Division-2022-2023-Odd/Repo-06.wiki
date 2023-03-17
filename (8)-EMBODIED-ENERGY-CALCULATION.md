@@ -65,7 +65,7 @@ Total Embodied Energy = Unit embodied Energy x Weight
 
  
 
-# 8.2 EMBODIED ENERGY CALCULATION(ALTERNATE MATERIALS)
+# 8.2 EMBODIED ENERGY CALCULATION (ALTERNATE MATERIALS)
 
 _**The alternate material for Acrylic sheet is a Polycarbonate sheet of the same dimensions.**_
 
