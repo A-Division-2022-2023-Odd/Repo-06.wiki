@@ -1,35 +1,50 @@
-# 3-d Model
+# 6.1 3D MODELING
 ## Front View
 ![model front view](https://user-images.githubusercontent.com/119315594/216476849-6131c715-140a-499a-97ac-0cb4d1c2f755.png)
 ## Top View
 ![Screenshot_20230203_051855](https://user-images.githubusercontent.com/119315594/216476901-b8c74c4b-3a28-46c8-b023-8648679ac9b5.png)
 
-#  Circuit Diagram
+# 6.2 CIRCUIT DIAGRAM 
 
 
 ![Screenshot 2023-03-17 190543](https://user-images.githubusercontent.com/119315594/225920282-f67d6904-786c-4f57-b8c8-a759f8c28cdc.png)
 
 
 
-# Flowchart
+# 6.3 FLOW CHART 
 ![Screenshot (8)](https://user-images.githubusercontent.com/119307391/216312381-c268a925-057d-41c4-af93-627a10094467.png)
 
 
 
-# Bills of Materials
+# 6.4 BILLS OF MATERIALS (BOM)
+
+> Sprint 1 
 |Sl no.|Name of the consumable|Specification|Description of the part|Quantity required|Fabrication|
 |------|----------------------|-------------|-----------------------|-----------------|-----------|
-|1|DC motor|10 RPM and 30 RPM|Enables wheel and gear rotation rotation|3|-|
+|1|DC motor|10 RPM |Enables gear rotation rotation|3|-|
+|2|Acrylic sheet|250mm x 150mm x 6mm|Chasis|1|Laser cutting|
+|3|Jumper wires||Aluminium|5||
+|4|Nuts and Bolts|M5 30mm|To fix the position of base, wheels and rack and pinion|6||
+
+> Sprint 2
+|Sl no.|Name of the consumable|Specification|Description of the part|Quantity required|Fabrication|
+|------|----------------------|-------------|-----------------------|-----------------|-----------|
+|1|DC motor|Two 30 RPM |Enables wheel rotation rotation|3|-|
+|2|Jumper wires||Aluminium|10||
+|3|Bluetooth Module HC05|-|To control the movement of back wheels|1|-|
+
+> Sprint 3 
+
+|Sl no.|Name of the consumable|Specification|Description of the part|Quantity required|Fabrication|
+|------|----------------------|-------------|-----------------------|-----------------|-----------|
+|1|Fingerprint Sensor||For locking mechanism|1||
 |2|Foam sheets|3mm|Base|3|Sanding|
-|3|Acrylic sheet|250mm x 150mm x 6mm|Chasis|1|Laser cutting|
-|4|Jumper wires||Aluminium|16||
-|5|Nuts and Bolts|M5 30mm|To fix the position of base, wheels and rack and pinion|6||
-|6|Fingerprint Sensor||For locking mechanism|1||
 
 
-# MECHANISMS AND RESOURCE SPECIFICATIONS
-## **Motor sizing**
-### DC motor sizing calculation for wheel movement
+
+# 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS
+**Motor sizing**
+ DC motor sizing calculation for wheel movement
 Volume of our model - 15.95 cm^3
 
 mass = volume x density
@@ -54,7 +69,7 @@ ___We have to use two 30 RPM DC motors___
 
 ___30 RPM 12V Low noise DC motor with metal gears - Grade A___
 
-### DC motor sizing calculation for gear
+**** DC motor sizing calculation for gear****
 
 Mass of Rack and pinion - 0.207g
 
@@ -80,7 +95,7 @@ ___We have to use 10 RPM , 12V centre shaft DC geared motor___
 
 
 
-## Adaptor sizing
+_** Adaptor sizing**_
 
 |Component|Voltage|Current|Current*Factor of Safety(1.2)|
 |---------|-------|-------|------------------------|
@@ -93,4 +108,4 @@ For 3 60 rpm DC motors 12 Voltage and 300mA*factor of safety(1.2)*quantity(3)=10
 
 > 12V 1.5A Adaptor is required for our model
 
-# 3D MODEL
+# 6.6 3D MODEL
