@@ -140,3 +140,33 @@ For 3 60 rpm DC motors 12 Voltage and 300mA*factor of safety(1.2)*quantity(3)=10
 > 12V 1.5A Adaptor is required for our model
 
 # 6.6 3D MODEL
+
+[clamp.zip](https://github.com/A-Division-2022-2023-Odd/Repo-06/files/11003826/clamp.zip)
+
+[gear.zip](https://github.com/A-Division-2022-2023-Odd/Repo-06/files/11003829/gear.zip)
+
+[left rack and pinion assembly.zip](https://github.com/A-Division-2022-2023-Odd/Repo-06/files/11003830/left.rack.and.pinion.assembly.zip)
+
+[left rack and pinion.zip](https://github.com/A-Division-2022-2023-Odd/Repo-06/files/11003832/left.rack.and.pinion.zip)
+
+[rack 2.zip](https://github.com/A-Division-2022-2023-Odd/Repo-06/files/11003833/rack.2.zip)
+
+[rack and pinion full assembly.zip](https://github.com/A-Division-2022-2023-Odd/Repo-06/files/11003834/rack.and.pinion.full.assembly.zip)
+
+[wheel.zip](https://github.com/A-Division-2022-2023-Odd/Repo-06/files/11003835/wheel.zip)
+
+[camp rod gear assembly.zip](https://github.com/A-Division-2022-2023-Odd/Repo-06/files/11003836/camp.rod.gear.assembly.zip)
+
+[clamp to rod assembly.zip](https://github.com/A-Division-2022-2023-Odd/Repo-06/files/11003838/clamp.to.rod.assembly.zip)
+
+[clamp to rod.zip](https://github.com/A-Division-2022-2023-Odd/Repo-06/files/11003839/clamp.to.rod.zip)
+
+[clamp (2).zip](https://github.com/A-Division-2022-2023-Odd/Repo-06/files/11003840/clamp.2.zip)
+
+[base part.zip](https://github.com/A-Division-2022-2023-Odd/Repo-06/files/11003841/base.part.zip)
+
+[base with rack and pinion.zip](https://github.com/A-Division-2022-2023-Odd/Repo-06/files/11003842/base.with.rack.and.pinion.zip)
+
+**_FULL ASSEMBLY .iam FILE_**
+
+[FULL ASSEMBLY.zip](https://github.com/A-Division-2022-2023-Odd/Repo-06/files/11003859/FULL.ASSEMBLY.zip)
