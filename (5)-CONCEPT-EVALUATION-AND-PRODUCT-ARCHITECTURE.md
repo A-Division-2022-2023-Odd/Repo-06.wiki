@@ -1,7 +1,7 @@
 # PUGH CHART
 
 |Objectives|Weights|
-|-----------|-------|
+|:---------:|:-----:|
 |Safety|4|
 |Ease of use|5|
 |Portability|3|
@@ -9,7 +9,7 @@
 |Cost|1|
 
 |Design objectives|Weights|Concept 1|Concept 2|Concept 3|Concept 4|
-|-----------------|-------|---------|---------|---------|---------|
+|:---------------:|:-----:|:-------:|:-------:|:-------:|:-------:|
 |Safety|4|-|Datum|--|++|
 |Easy to use|5|-|Datum|++|+|
 |Durability|3|-|Datum|+|--|
@@ -22,7 +22,7 @@
 ##  5.1 JUSTIFICATIONS FOR SCORE GIVEN
 
 |Design No. | Objective | Score Allocated | Justification for the Score|
-|-----------|-----------|-----------------|----------------------------|
+|:---------------:|:-----:|:-------:|:--------|
 |1| Safety | - | Possibility of the third person figuring out the motion gesture is high|
 | | Ease of Use | - | The IR sensor is not always accurate|
 | | Durability | 0 | The sensor may easily be damaged due to external factors|
@@ -74,19 +74,19 @@
 
 
 |Car wheel unit|Locking unit|Indication(Interference Unit)|
-|--------------------------|----------------|--------------------------------------|
+|:----------------:|:-------------------------:|:------------------------------------:|
 |Spatial|||
 |Data|☒|☒|
 |Material|||
 
 |Locking unit| Car wheel unit|Indication(Interference Unit)|
-|----------------|---------------------------|--------------------------------------|
+|:----------------:|:-------------------------:|:------------------------------------:|
 |Spatial|||
 |Data|☒|☒|
 |Material|||
 
 |Indication(Interference Unit)| Car wheel unit| Locking unit |
-|---------------------------------------|--------------------------|------------------|
+|:----------------:|:-------------------------:|:------------------------------------:|
 |Spatial|||
 |Data|☒|☒|
 |Material|||
