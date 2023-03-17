@@ -1,11 +1,11 @@
- 7.1 SPRINT 1 
+#  7.1 SPRINT 1 
 
 ![sprint 1 image](https://user-images.githubusercontent.com/119315594/225940385-7a767185-0982-4dbb-a703-8e03ebb4fdff.jpg)
 
-7.2 SPRINT 2 
+# 7.2 SPRINT 2 
 
 ![sprint 2 image](https://user-images.githubusercontent.com/119315594/225940476-643342b8-993b-4dea-82be-a6d3a31bc6ff.jpg)
 
- 7.3 SPRINT 3 
+#  7.3 SPRINT 3 
 
 ![sprint 3 image](https://user-images.githubusercontent.com/119315594/225940567-4a73a270-5854-4a71-b99e-92f4fcce060a.jpg)
