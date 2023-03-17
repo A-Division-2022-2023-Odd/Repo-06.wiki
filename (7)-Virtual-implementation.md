@@ -7,7 +7,7 @@
 #  Circuit Diagram
 
 
-![Screenshot_20230205_162511](https://user-images.githubusercontent.com/119315594/216814929-b1b34233-3226-4677-8f67-5b2d1469b18f.png)
+![Screenshot 2023-03-17 190543](https://user-images.githubusercontent.com/119315594/225920282-f67d6904-786c-4f57-b8c8-a759f8c28cdc.png)
 
 
 
