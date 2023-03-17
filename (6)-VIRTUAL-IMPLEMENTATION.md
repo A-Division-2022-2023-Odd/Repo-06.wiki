@@ -74,7 +74,7 @@ _**Top View**_
 
 ## _**Motor sizing**_
 
- DC motor sizing calculation for wheel movement
+ **DC motor sizing calculation for wheel movement**
 
 Volume of our model - 15.95 cm^3
 
@@ -100,7 +100,7 @@ ___We have to use two 30 RPM DC motors___
 
 ___30 RPM 12V Low noise DC motor with metal gears - Grade A___
 
-** DC motor sizing calculation for gear**
+**DC motor sizing calculation for rack and pinion**
 
 Mass of Rack and pinion - 0.207g
 
