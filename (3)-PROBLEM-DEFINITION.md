@@ -2,7 +2,7 @@
 
 An electric automobile industry and furniture company are conducting a contest to get best looking mechanism for vehicles, doors, tables, drawers etc.
 
-# 3.1 QUESTION AND ANSWER
+## 3.1 QUESTION AND ANSWER
 
 |Sl no.|Questions|Answers|O/F/C|
 |------|---------|-------|-----|
@@ -20,7 +20,7 @@ An electric automobile industry and furniture company are conducting a contest t
 |12|Do you want it to automatically lock itself?|No, I want it to be completely Manual except for the locking part|Objective|
 |13|How strong do you want the lock to be?|I want it to be Durable|Objective|
 
-# 3.2 BASIC SURVEY AND REQUIREMENTS
+## 3.2 BASIC SURVEY AND REQUIREMENTS
 
 |Sl no.|Observations from survey|Requirements|
 |------|------------------------|------------|
@@ -31,7 +31,7 @@ An electric automobile industry and furniture company are conducting a contest t
 |5|Cost|About 5000 rupees|
 |6|Durability|It should be durable and lock the wheel securely|
 
-# 3.3 IDENTIFYING CLIENT'S OBJECTIVES
+## 3.3 IDENTIFYING CLIENT'S OBJECTIVES
 
 |Sl no.|Client Objectives|
 |-|-|
@@ -39,29 +39,29 @@ An electric automobile industry and furniture company are conducting a contest t
 |2|Non-portable|
 |3|Semi-automatic locking system|
 
-## PROBLEM DEFINITION VERSION 1.1
+### PROBLEM DEFINITION VERSION 1.1
 
 Design a non-portable semi-automatic Electromechanical lock for car wheels. It should be safe and durable.
 
-# 3.4 IDENTIFY CONSTRAINTS
+##  3.4 IDENTIFY CONSTRAINTS
 
 |Sl no.|Client Constraints|
 |-|-|
 |1|5000 rupees budget|
 |2|1 year warranty|
 
-## PROBLEM DEFINITION VERSION 1.2
+### PROBLEM DEFINITION VERSION 1.2
 
 Design a non-portable semi-automatic Electromechanical lock for car wheels. It should be safe and durable. The budget of the lock should not exceed 5000 rupees and should have a minimum 1 year warranty. 
 
-# 3.5 ESTABLISH FUNCTIONS
+## 3.5 ESTABLISH FUNCTIONS
 
 |Sl no.|Client Functions|
 |-|-|
 |1|Bluetooth connection|
 |2|Biometric lock(Fingerprint)|
 
-## PROBLEM DEFINITION VERSION 1.3
+### PROBLEM DEFINITION VERSION 1.3
 
 Design a non-portable semi-automatic Electromechanical lock for car wheels. It should be safe and durable. The budget of the lock should not exceed 5000 rupees and should have a minimum 1 year warranty. The movement of car wheels should be connected directly to the user's phone. The locking mechanism of the wheel should be controlled by a biometric (Fingerprint sensor) locking system.
 
