@@ -77,7 +77,7 @@ _**The alternate material for Acrylic sheet is a Polycarbonate sheet of the same
 
 ## 8.21 POLYCARBONATE SHEET
 
-_** CALCULATIONS**_
+_**CALCULATIONS**_
 
 Volume = 0.25 x 0.15 x 0.006 = 0.000225m^3                                    
 
