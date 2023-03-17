@@ -1,6 +1,6 @@
 # PUGH CHART
 
-|Obejectives|Weights|
+|Objectives|Weights|
 |-----------|-------|
 |Safety|4|
 |Ease of use|5|
