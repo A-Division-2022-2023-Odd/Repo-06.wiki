@@ -52,6 +52,7 @@ _**Top View**_
 |2|Acrylic sheet|250mm x 150mm x 6mm|Chasis|1|Laser cutting|
 |3|Jumper wires|-|Aluminium|8|-|
 |4|Nuts and Bolts|M5 3mm|To fix the position of base, wheels and rack and pinion|6|-|
+|5|Rack and Pinion|Rack - 140mm; Pinion - 20mm|Plastic|1|-|
 
 > Sprint 2
 
