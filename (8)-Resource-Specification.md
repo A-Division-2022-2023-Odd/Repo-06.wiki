@@ -3,23 +3,23 @@
 ### DC motor sizing calculation for wheel movement
 Volume of our model - 15.95 cm^3
 
-mass=volume x density
+mass = volume x density
 
-m=15.95 x 0.048
+m = 15.95 x 0.048
 
-> m=0.766 kg`
+> m = 0.766 kg`
 
-F=mg
+F = mg
 
- = 0.766 x 9.8
+  = 0.766 x 9.8
 
- = 7.5068 N
+  = 7.5068 N
 
-T=(F x r x 1.5)/9.8
+T = (F x r x 1.5)/9.8
 
 Here r is 5 cm
 
-> T=5.745 kg/cm^3
+> T = 5.745 kg/cm^3
 
 ___We have to use two 30 RPM DC motors___
 
@@ -29,19 +29,19 @@ ___30 RPM 12V Low noise DC motor with metal gears - Grade A___
 
 Mass of Rack and pinion - 0.207g
 
-F=mg
+F = mg
 
- = 0.207 x 9.8
+  = 0.207 x 9.8
 
- =2.0286 N 
+  = 2.0286 N 
 
-T=(F x r x 1.5)/9.8
+T = (F x r x 1.5)/9.8
 
 Distance between wheel and the gear is 2.5cm
 
-T=(2.0286 x 2.5 x 1.5)/9.8
+T = (2.0286 x 2.5 x 1.5)/9.8
 
-> T=7.237 kg/cm^3`
+> T = 7.237 kg/cm^3`
 
 
 ___We have to use 10 RPM , 12V centre shaft DC geared motor___
