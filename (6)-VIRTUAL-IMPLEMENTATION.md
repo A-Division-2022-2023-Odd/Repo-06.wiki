@@ -51,7 +51,7 @@ _**Top View**_
 |1|DC motor|10 RPM |Enables gear rotation rotation|3|-|
 |2|Acrylic sheet|250mm x 150mm x 6mm|Chasis|1|Laser cutting|
 |3|Jumper wires|-|Aluminium|8|-|
-|4|Nuts and Bolts|M5 30mm|To fix the position of base, wheels and rack and pinion|6|-|
+|4|Nuts and Bolts|M5 3mm|To fix the position of base, wheels and rack and pinion|6|-|
 
 > Sprint 2
 
@@ -66,7 +66,7 @@ _**Top View**_
 |Sl no.|Name of the consumable|Specification|Description of the part|Quantity required|Fabrication|
 |------|----------------------|-------------|-----------------------|:---------------:|:---------:|
 |1|Fingerprint Sensor|-|For locking mechanism|1|-|
-|2|Foam sheets|3mm|Base|3|Sanding|
+|2|Foam sheets|4mm|Base|3|Sanding|
 
 
 
