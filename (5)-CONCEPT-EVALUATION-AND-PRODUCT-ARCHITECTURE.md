@@ -1,4 +1,5 @@
-# Assign weights to the objectives
+# PUGH CHART
+
 |Obejectives|Weights|
 |-----------|-------|
 |Safety|4|
@@ -7,7 +8,6 @@
 |Looks/Aesthetic|2|
 |Cost|1|
 
-# Pugh chart for the 4 alternative designs shown in figures
 |Design objectives|Weights|Concept 1|Concept 2|Concept 3|Concept 4|
 |-----------------|-------|---------|---------|---------|---------|
 |Safety|4|-|Datum|--|++|
@@ -19,7 +19,7 @@
 |Score (-) |   | -12 | 0 | -8 | -8 |
 |Total |   | -9 | 0 | 8 | 7|
 
-# Justifications
+#  5.1 JUSTIFICATIONS FOR SCORE GIVEN
 
 |Design No. | Objective | Score Allocated | Justification for the Score|
 |-----------|-----------|-----------------|----------------------------|
@@ -44,21 +44,25 @@
 | |Looks/Aesthetics | + | Elegant|
 | |Cost | -- | MPU 6050 board is expensive| 
 
-### Selected design - Design 2
+#  5.2 SELECTED DESIGN
 
-![concept 2](https://user-images.githubusercontent.com/119315594/225936342-592d555c-b1c5-495e-92b3-bb0dd4288b2f.jpg)
+> Selected design - Design 2
+
+![concept 2 dupe](https://user-images.githubusercontent.com/119315594/225945854-fffe42de-89d3-455e-8cd0-8d4b92bfe63c.jpg)
 
 
 
-# Product Architecture
 
-## Functional Clustering
+
+# 5.3 PRODUCT ARCHITECTURE
+
+# 5.4 FUNCTION CLUSTERING
 
 ![Screenshot 2023-03-17 200508](https://user-images.githubusercontent.com/119315594/225935154-38326101-9b84-4801-bdde-03577b762f47.png)
 
 
 
-## Subsystem List
+#   5.5 INTERACTION BETWEEN SUBSYSTEMS
 
 |Sl no.|Sub Systems|
 |-------|-----------------|
