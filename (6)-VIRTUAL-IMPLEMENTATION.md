@@ -131,11 +131,11 @@ ___We have to use 10 RPM , 12V centre shaft DC geared motor___
 |Component|Voltage|Current|Current*Factor of Safety(1.2)|
 |---------|-------|-------|------------------------|
 |Arduino Mega|12V|100mA|120mA|
-|DC motor 60 rpm|12V|900mA|1080mA|
+|DC motor|12V|900mA|1080mA|
 
 For Arduino mega 12 Voltage and 100mA*factor of safety(1.2)=120mA is required
 
-For 3 60 rpm DC motors 12 Voltage and 300mA*factor of safety(1.2)*quantity(3)=1080mA i.e. 1.08A is required
+For three DC motors 12 Voltage and 300mA*factor of safety(1.2)*quantity(3)=1080mA i.e. 1.08A is required
 
 > 12V 1.5A Adaptor is required for our model
 
