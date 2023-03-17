@@ -10,15 +10,15 @@ _**Top View**_
 
 # 6.2 CIRCUIT DIAGRAM 
 
-_**Circuit diagram of Subsystem 1 (Handling Car Wheel Movement unit)**_
+## Circuit diagram of Subsystem 1 (Handling Car Wheel Movement unit)
 
 ![Screenshot 2023-03-17 212425](https://user-images.githubusercontent.com/119315594/225955714-14e55aa6-d328-4fec-93fb-3e7e8e960db2.png)
 
-_**Circuit diagram of Subsystem 2 (Locking unit)**_
+## Circuit diagram of Subsystem 2 (Locking unit)
 
 ![Screenshot 2023-03-17 211358](https://user-images.githubusercontent.com/119315594/225955946-9fb1376a-c6be-49fb-b501-e6edc6e815f3.png)
 
-_**Circuit diagram of combined Subsystems**_
+## Circuit diagram of combined Subsystems
 
 ![Screenshot 2023-03-17 190543](https://user-images.githubusercontent.com/119315594/225920282-f67d6904-786c-4f57-b8c8-a759f8c28cdc.png)
 
@@ -26,16 +26,16 @@ _**Circuit diagram of combined Subsystems**_
 
 # 6.3 FLOW CHART 
 
-**_LOCKING UNIT_**
+## **_LOCKING UNIT_**
 
 ![Screenshot 2023-03-17 214008](https://user-images.githubusercontent.com/119315594/225959684-e7215abe-a0fe-4869-8588-5aea0ca44e11.png)
 
 
-**_HANDLING CAR WHEEL UNIT_**
+## **_HANDLING CAR WHEEL UNIT_**
 
 ![image](https://user-images.githubusercontent.com/119315594/225959565-37dbf94c-9b99-4a70-82ad-331eab18fff6.png)
 
-**_ALL UNITS COMBINED_**
+## **_ALL UNITS COMBINED_**
 
 
 ![Screenshot 2023-03-17 220705](https://user-images.githubusercontent.com/119315594/225965266-daad34f0-1535-4f63-832d-9aa4487d517c.png)
@@ -72,7 +72,7 @@ _**Circuit diagram of combined Subsystems**_
 
 # 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS
 
-**Motor sizing**
+## _**Motor sizing**_
 
  DC motor sizing calculation for wheel movement
 
@@ -100,7 +100,7 @@ ___We have to use two 30 RPM DC motors___
 
 ___30 RPM 12V Low noise DC motor with metal gears - Grade A___
 
-**** DC motor sizing calculation for gear****
+** DC motor sizing calculation for gear**
 
 Mass of Rack and pinion - 0.207g
 
@@ -126,7 +126,7 @@ ___We have to use 10 RPM , 12V centre shaft DC geared motor___
 
 
 
-_** Adaptor sizing**_
+## _** Adaptor sizing**_
 
 |Component|Voltage|Current|Current*Factor of Safety(1.2)|
 |---------|-------|-------|------------------------|
