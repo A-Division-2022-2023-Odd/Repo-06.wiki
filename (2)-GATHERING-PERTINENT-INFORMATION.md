@@ -110,7 +110,7 @@ A ring and pinion gear is the differential's critical point of power transfer. A
 1. HC05 Bluetooth Module
 
 
-## 2.20 IDEA OR EXECUTION OF THE PLAN
+# 2.2 IDEA OR EXECUTION OF THE PLAN
 
 Here are the link to the videos that we are going to be referring to while making the Electromechanical lock 
 
