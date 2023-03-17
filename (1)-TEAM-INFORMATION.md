@@ -1,8 +1,10 @@
-# Engineering Exploration
-## Course project data
-### Student Information
+# 1.1 ENGINEERING EXPLORATION
 
-Welcome to EE project
+# 1.2 COURSE PROJECT DATA
+
+## 1.21 STUDENT INFORMATION
+
+_**Welcome to EE project**_
 
 |Sl No.|Student Name|Student USN|
 |------|------------|-----------|
