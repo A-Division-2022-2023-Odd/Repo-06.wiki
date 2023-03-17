@@ -1,6 +1,6 @@
 # Motor and Adaptor sizing
 ## **Motor sizing**
-
+### DC motor sizing calculation for wheel movement
 Volume of our model - 15.95 cm^3
 
 mass=volume x density
@@ -17,13 +17,39 @@ F=7.5068 N
 
 T=(F x r x 1.5)/9.8
 
-Distance between wheel and gear is 5 cm
+Here r is 5 cm
 
-> T=3.445 kg/cm^3
+> T=5.745 kg/cm^3
 
-___We have to use 60 RPM , 12V centre shaft DC geared motor___
+___We have to use two 30 RPM DC motors___
 
-___60 RPM 12V Low noise DC motor with metal gears - Grade A___
+___30 RPM 12V Low noise DC motor with metal gears - Grade A___
+
+### DC motor sizing calculation for gear
+
+Mass of Rack and pinion - 0.207g
+
+F=mg
+
+F=0.207 x 9.8
+
+F=2.0286 N 
+
+T=(F x r x 1.5)/9.8
+
+Distance between wheel and the gear is 2.5cm
+
+T=(2.0286 x 2.5 x 1.5)/9.8
+
+> T=7.237 kg/cm^3`
+
+
+___We have to use 10 RPM , 12V centre shaft DC geared motor___
+
+
+
+
+
 
 ## Adaptor sizing
 
