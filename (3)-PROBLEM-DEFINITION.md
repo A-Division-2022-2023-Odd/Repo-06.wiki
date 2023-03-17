@@ -21,6 +21,7 @@ An electric automobile industry and furniture company are conducting a contest t
 |13|How strong do you want the lock to be?|I want it to be Durable|Objective|
 
 # 3.2 BASIC SURVEY AND REQUIREMENTS
+
 |Sl no.|Observations from survey|Requirements|
 |------|------------------------|------------|
 |1|Portability|It should be fixed|
@@ -33,34 +34,40 @@ An electric automobile industry and furniture company are conducting a contest t
 # 3.3 IDENTIFYING CLIENT'S OBJECTIVES
 
 |Sl no.|Client Objectives|
+|-|-|
 |1|Safe and durable|
 |2|Non-portable|
 |3|Semi-automatic locking system|
 
-PROBLEM DEFINITION VERSION 1.1
+## PROBLEM DEFINITION VERSION 1.1
+
 Design a non-portable semi-automatic Electromechanical lock for car wheels. It should be safe and durable.
 
 # 3.4 IDENTIFY CONSTRAINTS
 
 |Sl no.|Client Constraints|
+|-|-|
 |1|5000 rupees budget|
 |2|1 year warranty|
+
+## PROBLEM DEFINITION VERSION 1.2
 
 Design a non-portable semi-automatic Electromechanical lock for car wheels. It should be safe and durable. The budget of the lock should not exceed 5000 rupees and should have a minimum 1 year warranty. 
 
 # 3.5 ESTABLISH FUNCTIONS
 
 |Sl no.|Client Functions|
+|-|-|
 |1|Bluetooth connection|
 |2|Biometric lock(Fingerprint)|
+
+## PROBLEM DEFINITION VERSION 1.3
 
 Design a non-portable semi-automatic Electromechanical lock for car wheels. It should be safe and durable. The budget of the lock should not exceed 5000 rupees and should have a minimum 1 year warranty. The movement of car wheels should be connected directly to the user's phone. The locking mechanism of the wheel should be controlled by a biometric (Fingerprint sensor) locking system.
 
 
 
 
-## Problem Definition
-Design a non-portable semi-automatic Electromechanical lock for car wheels. It should have a biometric locking system(Fingerprint Sensor) and the movement of the car wheels should be controlled by Phone through bluetooth. The cost shouldn't exceed 5000 Rupees and it should have a minimum warranty of 5 years. The wheels of the car should move forward, backward, left and right on command from the user's phone. The lock should be secure and durable.
 
 
 
