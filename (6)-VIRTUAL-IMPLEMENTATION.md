@@ -51,7 +51,7 @@ _**Top View**_
 |1|DC motor|10 RPM |Enables gear rotation rotation|3|-|
 |2|Acrylic sheet|250mm x 150mm x 6mm|Chasis|1|Laser cutting|
 |3|Jumper wires|-|Aluminium|8|-|
-|4|Nuts and Bolts|M5 3mm|To fix the position of base, wheels and rack and pinion|6|-|
+|4|Nuts and Bolts|M5 3mm|To fix the position of base, wheels and rack and pinion|10|-|
 |5|Rack and Pinion|Rack - 140mm; Pinion - 20mm|Plastic|1|-|
 
 > Sprint 2
