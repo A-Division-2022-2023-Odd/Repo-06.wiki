@@ -50,7 +50,7 @@ _**Circuit diagram of combined Subsystems**_
 |------|----------------------|-------------|-----------------------|-----------------|-----------|
 |1|DC motor|10 RPM |Enables gear rotation rotation|3|-|
 |2|Acrylic sheet|250mm x 150mm x 6mm|Chasis|1|Laser cutting|
-|3|Jumper wires||Aluminium|5||
+|3|Jumper wires||Aluminium|8||
 |4|Nuts and Bolts|M5 30mm|To fix the position of base, wheels and rack and pinion|6||
 
 > Sprint 2
@@ -58,7 +58,7 @@ _**Circuit diagram of combined Subsystems**_
 |Sl no.|Name of the consumable|Specification|Description of the part|Quantity required|Fabrication|
 |------|----------------------|-------------|-----------------------|-----------------|-----------|
 |1|DC motor|Two 30 RPM |Enables wheel rotation rotation|3|-|
-|2|Jumper wires||Aluminium|10||
+|2|Jumper wires||Aluminium|12||
 |3|Bluetooth Module HC05|-|To control the movement of back wheels|1|-|
 
 > Sprint 3 
