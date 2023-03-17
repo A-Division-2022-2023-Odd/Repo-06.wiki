@@ -71,7 +71,7 @@
 |3|Indication|
 
 
-## Interaction Details
+
 
 |Car wheel unit|Locking unit|Indication(Interference Unit)|
 |--------------------------|----------------|--------------------------------------|
