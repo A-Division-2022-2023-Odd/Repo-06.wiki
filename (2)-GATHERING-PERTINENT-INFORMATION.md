@@ -1,15 +1,15 @@
-# ELECTRO MECHANICAL LOCK
+# 2.1 ELECTRO MECHANICAL LOCK
 
-## Need Statement
+## 2.11 NEED STATEMENT
 An electric automobile industry and furniture company are conducting a contest to get best looking mechanism for vehicles, doors, tables, drawers etc.
 
-## Introduction
+## 2.12 INTRODUCTION
 * Electromechanical locks has a wide range of usage where there are demands of fast locking and operation. Electromechanical locks can be used on both light and heavy interior doors, exterior doors and also on fire protective doors.
 * These electronic door locks can be controlled by a variety of electrical impulse generating equipment. For example access control systems, keypad, card reader and timer. 
 * The locks have sensors with the following monitoring outputs: position of bolt, handle down, request to exit, door status.
 * The locks can always be opened mechanically through cylinder or thumbturn.
 
-## Importance of Electromechanical locks
+## 2.13 IMPORTANCE OF ELECTROMECHANICAL LOCK
 * Probably the first advantage of an electromechanical lock is the choice of electronic credentials. These include a keypad and codes, electronic cards including magstripe, proximity and smart cards, and biometrics including fingerprint, facial characteristics and retina scans.
 * An advantage of electromechanical locks is employees, especially maintenance and security personnel, no longer have to carry rings of keys for access.
 * Mechanical override is an important consideration. If the electronics stop functioning, a mechanical override can be a lifesaver. On the other hand, mechanical override is not monitored on some electromechanical locks, permitting someone to use a key in order to gain access at anytime without a record.
@@ -21,24 +21,26 @@ An electric automobile industry and furniture company are conducting a contest t
 * Electromechanical locks can provide remote access as well as one-time user codes for a single use by an authorized individual. A one-time user code is designed for single access and can be programmed to expire if the code has not been entered with a specified period of time.
 * When it comes to car security, it’s important to add layers of security as opposed to just one type, like a [steering wheel] lock, for example. Don’t get us wrong, the steering wheel lock can aid in preventing your car from being stolen, but it’s not without its flaws. Ultimately, we wondered if steering wheel locks really serve their purpose.
 
-## Disadvantages of an Electromechanical lock
+## 2.14 DISADVANTAGES OF AN ELECTRO-MECHANICAL LOCK
 * The disadvantage is that mechanical locks are usually easier to make repairs and less expensive to replace.
 * Many electromechanical locks are designed for field troubleshooting, but are not designed for field repair. They may require replacement instead of repair.
 * It requires low break-in force, and requires continuous power supply in order to maintain the locked state, higher power consumption and limited life of the back-up battery.
 
-## Working and Components of an electromechanical lock
-Steering Lock
+## 2.15 WORKING AND COMPONENTS ELECTRO MECHANICAL LOCK
 
-![IMG_20221216_202339](https://user-images.githubusercontent.com/119519787/208235962-8db6977c-23a8-4633-a152-81c3cf4d000c.jpg)
+Car wheel lock
 
-## MPU6050 Gyro/Accelerometer Sensor
+![image](https://user-images.githubusercontent.com/119315594/225997462-5bcf211f-89d4-4951-8c7f-07dade1c5d7f.png)
+
+## 2.16 MPU6050 GYRO/ACCELEROMETER SENSOR
+
 The sensor contains a MEMS accelerometer and a MEMS gyro in a single chip. It is very accurate, as it contains a 16-bits analog to digital conversion hardware for each channel. Therefor it captures the x, y, and z channel at the same time. The sensor uses the I2C-bus to interface with the Arduino.
 
 The MPU6050 consist of 3-axis Accelerometer with Micro Electro Mechanical (MEMs) technology. It used to detect the angle of tilt or inclination along the X, Y, and Z axes as shown in the below figure.
 
 ![](https://how2electronics.com/wp-content/uploads/2018/06/3_Angle_of_Inclination-300x265.png)
 
-## Cam and follower Mechanism: -
+## 2.17 CAM AND FOLLOWER MECHANISM
 
 A cam is a rotating or sliding piece in a mechanical linkage that drives a mating component known as a follower. From a functional viewpoint, a cam-and-follower arrangement is very similar to the linkages. The cam accepts an input motion (rotary motion or linear motion) and imparts a resultant motion (linear motion or rotary motion) to a follower.
 
@@ -62,7 +64,7 @@ Pitch circle: A circle drawn from the cam center and passes through the pitch po
 
 Stroke: The greatest distance or angle through which the follower moves or rotates
 
-### Types of cam
+_**TYPES OF CAM**_
 Cams can be classified into the following three types based on their shapes. They are:
 
 * Plate or disk cams: Plate or disk cams are the simplest and most common type of cam. A plate cam is illustrated in figure 3 (a). This type of cam is formed on a disk or plate. The radial distance from the center of the disk is varied throughout the circumference of the cam. Allowing a follower to ride on this outer edge gives the follower a radial motion.
@@ -71,7 +73,8 @@ Cams can be classified into the following three types based on their shapes. The
 
 ![](https://mechanicalengineering.blog/wp-content/uploads/2015/12/cam-types.png)
 
-## Working of Linkage Mechanisms
+## 2.17 WORKING OF LINKAGE MECHANISM
+
 (1) When the ignition key is in the ACC or ON position When the ignition key is in the ACC or ON position, the lock stopper and lock bar are pushed to the right by the cam of the camshaft. The lock release lever therefore falls into the groove in the lock stopper, preventing the lock stopper and lock bar from moving to the left, and thus preventing the steering wheel from being locked while the vehicle is being driven.
 (2) When the ignition key is turned from ON to ACC position When the ignition key is turned from ON to ACC position (shutting off the engine), the lock release lever strikes against the left edge of the groove in the lock stopper, preventing the lock stopper and lock bar from moving to the left (and thus preventing the steering wheel from being locked).
 
@@ -88,16 +91,18 @@ A steering linkage is a combination of the rods and arms that transmit the movem
 
 ![image](https://user-images.githubusercontent.com/119512278/209097742-c71afc2d-a986-427d-b7ce-3472746d416c.png)
 
-## Rack and pinion Mechanism
+## 2.18 RACK AND PINION MECHANISM
 
-Rack and [pinion](https://www.globalspec.com/ds/879/areaspec/type_pinion) gears are used to convert rotation into linear motion. The flat, toothed part is the rack and the gear is the pinion. A piston coaxial to the rack provides hydraulic assistance force, and an open centered rotary valve controls the assist level. A rack and pinion gears system is composed of two gears. The normal round gear is the pinion gear and the straight or flat gear is the rack. The rack has teeth cut into it and they mesh with the teeth of the pinion gear.
+Rack and pinion gears are used to convert rotation into linear motion. The flat, toothed part is the rack and the gear is the pinion. A piston coaxial to the rack provides hydraulic assistance force, and an open centered rotary valve controls the assist level. A rack and pinion gears system is composed of two gears. The normal round gear is the pinion gear and the straight or flat gear is the rack. The rack has teeth cut into it and they mesh with the teeth of the pinion gear.
 
 ![image](https://user-images.githubusercontent.com/119315594/225927147-196aac17-2024-4502-860e-c9591ec38eaa.png)
 
 A ring and pinion gear is the differential's critical point of power transfer. A ring and pinion gear set is one of the simplest performance modifications that can be performed on a vehicle. The most common reason to change ring and pinion ratios from the original equipment is to retain power when bigger tires are put on a vehicle. The torque can be increased by a ratio change when there is enhanced pulling or higher take off power from a dead start. A well designed mechanism such as the rack and pinion gears save effort and time.
 
 
-## Components to use in our project
+
+
+## 2.19 COMPONENTS TO USE IN OUR PROJECT
 1. Arduino 2560 mother board
 1. Fingerprint Sensor
 1. Wires and cables
@@ -105,7 +110,7 @@ A ring and pinion gear is the differential's critical point of power transfer. A
 1. HC05 Bluetooth Module
 
 
-## Idea or Execution of the plan
+## 2.20 IDEA OR EXECUTION OF THE PLAN
 
 Here are the link to the videos that we are going to be referring to while making the Electromechanical lock 
 
@@ -119,7 +124,7 @@ Here are the link to the videos that we are going to be referring to while makin
 
 
 
-# Links 
+## 2.21 LINKS 
 1. https://www.safetron.com/en/products/electromechanical-locks
 1. https://www.locksmithledger.com/electronics-access-control/article/10252619/benefits-of-electromechanical-locks-for-controlling-access
 1. https://www.assaabloy.com/tz/en/stories/news/electromechanical-&-electric-locks--know-your-options 
