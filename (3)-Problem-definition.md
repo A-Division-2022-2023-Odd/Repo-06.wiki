@@ -1,3 +1,6 @@
+
+An electric automobile industry and furniture company are conducting a contest to get best looking mechanism for vehicles, doors, tables, drawers etc.
+
 # Identifying Objective, Function and Constraints
 
 |Sl no.|Questions|Answers|O/F/C|
