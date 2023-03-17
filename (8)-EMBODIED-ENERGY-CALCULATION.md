@@ -4,7 +4,9 @@
 
 
 ## 8.11 ACRYLIC SHEET
-__** CALCULATIONS**__
+
+_**CALCULATIONS**_
+
 Volume = 0.25 x 0.15 x 0.006 = 0.000225m^3    
                                 
 Weight = Density x Volume
