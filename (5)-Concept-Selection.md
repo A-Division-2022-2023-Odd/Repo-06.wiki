@@ -69,19 +69,19 @@
 
 ## Interaction Details
 
-|Steering wheel unit|Locking unit|Indication(Interference Unit)|
+|Car wheel unit|Locking unit|Indication(Interference Unit)|
 |--------------------------|----------------|--------------------------------------|
 |Spatial|||
 |Data|☒|☒|
 |Material|||
 
-|Locking unit| Steering wheel unit|Indication(Interference Unit)|
+|Locking unit| Car wheel unit|Indication(Interference Unit)|
 |----------------|---------------------------|--------------------------------------|
 |Spatial|||
 |Data|☒|☒|
 |Material|||
 
-|Indication(Interference Unit)| Steering wheel unit| Locking unit |
+|Indication(Interference Unit)| Car wheel unit| Locking unit |
 |---------------------------------------|--------------------------|------------------|
 |Spatial|||
 |Data|☒|☒|
