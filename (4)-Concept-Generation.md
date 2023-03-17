@@ -1,18 +1,23 @@
 # List of Functions
 
-![Screenshot_20221222_224001](https://user-images.githubusercontent.com/119315594/209189196-e7af0ff8-38c2-4ca5-bb7d-30366459bf9f.png)
+![Screenshot 2023-03-17 195342](https://user-images.githubusercontent.com/119315594/225932380-c9c22b95-d47c-4b3c-83b4-bbb9e88562cd.png)
+
+
 
 # Function Tree
 
-![Screenshot_20221222_224118](https://user-images.githubusercontent.com/119315594/209189399-6ec78bcc-1e64-43da-bce7-e5742a225122.png)
+![Screenshot 2023-03-17 195509](https://user-images.githubusercontent.com/119315594/225932525-e0cdda5e-e2e5-406f-ba97-4cd749c2aab6.png)
+
 
 # Morphological Chart
 
-![Screenshot_20221222_224235](https://user-images.githubusercontent.com/119315594/209189571-0c015c05-02d9-4f4b-9b09-985bafb63a07.png)
+![Screenshot 2023-03-17 200254](https://user-images.githubusercontent.com/119315594/225934574-b2cb5997-691b-41ed-adf4-7a40180456cc.png)
+
 
 # Generated Concepts
 
-![Screenshot_20221222_224357](https://user-images.githubusercontent.com/119315594/209189754-cd551fe8-e95b-4105-b72d-3593b8923ec7.png)
+![Screenshot 2023-03-17 195614](https://user-images.githubusercontent.com/119315594/225932783-c3d157a1-bedd-4458-97ba-bf4960b78b21.png)
+
 
 # Photo's Concept
 
@@ -22,7 +27,9 @@
 
 ## Concept 2
 
-![image](https://user-images.githubusercontent.com/119519787/209299216-5c0174af-f4af-4384-8589-b3c39a9a7a21.png)
+![concept 2](https://user-images.githubusercontent.com/119315594/225934808-b3c9b486-315d-44fc-b2e8-4909dfcbafd1.jpg)
+
+
 
 ## Concept 3
 
