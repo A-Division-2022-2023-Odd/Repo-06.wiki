@@ -10,15 +10,15 @@ _**Top View**_
 
 # 6.2 CIRCUIT DIAGRAM 
 
-## Circuit diagram of Subsystem 1 (Handling Car Wheel Movement unit)
+## Handling Car Wheel Movement unit (Subsystem 1)
 
 ![Screenshot 2023-03-17 212425](https://user-images.githubusercontent.com/119315594/225955714-14e55aa6-d328-4fec-93fb-3e7e8e960db2.png)
 
-## Circuit diagram of Subsystem 2 (Locking unit)
+## Locking unit (Subsystem 2)
 
 ![Screenshot 2023-03-17 211358](https://user-images.githubusercontent.com/119315594/225955946-9fb1376a-c6be-49fb-b501-e6edc6e815f3.png)
 
-## Circuit diagram of combined Subsystems
+## Combined Subsystems
 
 ![Screenshot 2023-03-17 190543](https://user-images.githubusercontent.com/119315594/225920282-f67d6904-786c-4f57-b8c8-a759f8c28cdc.png)
 
