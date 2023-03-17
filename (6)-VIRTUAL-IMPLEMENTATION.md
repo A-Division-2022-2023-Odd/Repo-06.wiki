@@ -45,8 +45,11 @@
 
 
 # 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS
+
 **Motor sizing**
+
  DC motor sizing calculation for wheel movement
+
 Volume of our model - 15.95 cm^3
 
 mass = volume x density
