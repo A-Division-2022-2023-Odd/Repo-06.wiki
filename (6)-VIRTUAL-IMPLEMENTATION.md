@@ -67,7 +67,7 @@ _**Top View**_
 |Sl no.|Name of the consumable|Specification|Description of the part|Quantity required|Fabrication|
 |------|----------------------|-------------|-----------------------|:---------------:|:---------:|
 |1|Fingerprint Sensor|-|For locking mechanism|1|-|
-|2|Foam sheets|4mm|Base|3|Sanding|
+|2|Foam sheets|8 mm|Base|3|Sanding|
 
 
 
